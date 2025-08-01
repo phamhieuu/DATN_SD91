@@ -9,10 +9,10 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>org.example</groupId>
-	<artifactId>DATN_Website_SuperShoes</artifactId>
+	<artifactId>DATN_Website_BeST</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>DATN_Website_SuperShoes</name>
-	<description>DATN_Website_SuperShoes</description>
+	<name>DATN_Website_BeST</name>
+	<description>DATN_Website_BeST</description>
 	<url/>
 	<licenses>
 		<license/>
